@@ -1,0 +1,26 @@
+{
+    "name": "nw.shared.validation",
+    "image": "nw.shared.validation:main",
+    "initializeCommand": "cd .devcontainer/main && docker build -f Dockerfile -t nw.shared.validation:main ../..",
+    "runArgs": ["--name", "nw.shared.validation-main"],
+    "containerEnv": {
+        "DEVCONTAINER_NAME": "nw.shared.validation",
+        "DOTNET_BIN_PATH": "/workspaces/.dotnet-bin"
+    },
+    "customizations": {
+        "vscode": {
+            "settings": {},
+            "extensions": [
+                "ms-dotnettools.csdevkit",
+                "ms-dotnettools.csharp",
+                "ms-vscode.PowerShell",
+                "shd101wyy.markdown-preview-enhanced"
+            ]
+        }
+    },
+    "mounts": [
+        "source=nw.shared.validation-cache,target=/cache,type=volume",
+        "source=${localEnv:USERPROFILE}/Desktop/nw.shared.validation/,target=/home/nw.shared.validation/,type=bind,consistency=cached"
+    ],
+    "postStartCommand": "bash .devcontainer/main/devcontainer.sh"
+}
