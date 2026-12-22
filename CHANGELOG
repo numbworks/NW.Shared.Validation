@@ -1,2 +1,8 @@
+v1.0.1
+- Maintenance:
+	- Added support for named devcontainer, tasks.json, nwbuilders, nwlaunchers, nwmakefiles.
+- Documentation:
+	- Feature: updated to v1.0.1.
+
 v1.0.0
 - Initial release.
