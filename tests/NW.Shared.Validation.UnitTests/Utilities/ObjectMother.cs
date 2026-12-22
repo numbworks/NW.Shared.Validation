@@ -2,7 +2,6 @@
 using System.Collections.Generic;
 using System.Linq;
 using NUnit.Framework;
-using System.Reflection;
 using NW.Shared.Validation.UnitTests.Utilities;
 
 namespace NW.Shared.Validation.UnitTests
@@ -51,8 +50,3 @@ namespace NW.Shared.Validation.UnitTests
 
     }
 }
-
-/*
-    Author: numbworks@gmail.com
-    Last Update: 10.02.2024
-*/

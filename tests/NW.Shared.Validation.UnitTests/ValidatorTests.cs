@@ -546,8 +546,3 @@ namespace NW.Shared.Validation.UnitTests
 
     }
 }
-
-/*
-    Author: numbworks@gmail.com
-    Last Update: 10.02.2024
-*/

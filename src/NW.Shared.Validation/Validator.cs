@@ -234,8 +234,3 @@ namespace NW.Shared.Validation
 
     }
 }
-
-/*
-    Author: numbworks@gmail.com
-    Last Update: 10.02.2024
-*/
