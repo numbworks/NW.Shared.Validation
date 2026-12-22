@@ -2,9 +2,8 @@
 using System.Collections.Generic;
 using System.Linq;
 using NUnit.Framework;
-using NW.Shared.Validation.UnitTests.Utilities;
 
-namespace NW.Shared.Validation.UnitTests
+namespace NW.Shared.Validation.UnitTests.Utilities
 {
     public static class ObjectMother
     {
